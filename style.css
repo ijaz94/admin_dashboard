@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Roboto", sans-serif;
+   
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-areas: 
+        "sidebar header "
+        "sidebar main";
+    grid-template-rows: 1fr 4fr;
+    grid-template-columns: 1fr 4fr;
+}
+
+sidebar {
+    grid-area: sidebar;
+    background-color: rgb(30, 159, 240);
+    color: white;
+}
+
+.dashboard {
+    margin: 1rem;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 1rem;
+    justify-items: center;
+    align-items: center;
+}
+
+.dashboard-icon {
+    filter: invert(100%);
+    height: 3rem;
+    width: 3rem;
+}
+
+.dashboard-text {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.menu {
+    margin: 3rem 1rem;
+    padding: 1rem;
+}
+
+.menu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.menu-item {
+
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 1rem;
+    align-items: center;
+    justify-items: center;
+    margin: 2rem auto;
+}
+
+.icon {
+    filter: invert(100%);
+    height: 2rem; 
+    width: 2rem;
+}
+
+header {
+    grid-area: header;
+    background-color: rgb(255, 255, 255);
+}
+
+.top-header {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto auto;
+    margin: 1rem;
+    padding: 1rem 2rem 1rem 1rem;
+    gap: 1rem;
+    align-items: center;
+    
+}
+
+.search-icon {
+    height: 2rem;
+    width: 2rem;
+    filter: invert(30%);
+}
+
+.search-input {
+    width: 60%;
+    border: none;
+    border-radius: 1rem;
+    background-color: rgb(214, 205, 205);
+    padding: 0.2rem 1rem;
+    font-size: 1rem;
+}
+
+.bell-icon {
+    height: 2rem;
+    width: 2rem;
+    filter: invert(30%);
+}
+
+.profile-img {
+    height: 2.5rem;
+    width: 2.5rem;
+    border-radius: 50%;
+}
+
+.header-bottom {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto auto;
+    gap: 1rem;
+    align-items: center;
+    margin: 1rem;
+    padding: 1rem 2rem 1rem 1rem;
+}
+
+.header-button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 1rem;
+    background-color: rgb(30, 159, 240);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+    
+
+main {
+    grid-area: main;
+    background-color: rgb(214, 205, 205);
+   
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    
+    grid-template-areas: "projects announcements"
+    "projects trending";
+    margin: 1rem;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+.projects {
+    grid-area: projects;
+
+}
+
+.project-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+    
+}
+.card {
+    background-color: white;
+    padding: 1rem;
+    border-left: solid 0.6rem orange;
+    border-radius: 1rem;
+    display: grid;
+    grid-template-rows: repeat(2, auto);
+    align-content: space-between;
+}
+
+.card-icons {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: end;
+    gap: 1rem;
+    padding: 1rem;
+}
+.card-icon {
+    height: 1.5rem;
+    width: 1.5rem;
+    
+}
+
+.card-icon:last-child {
+    transform: rotate(273deg);
+}
+
+.announcements {
+    grid-area: announcements;
+    margin: 0.5rem 1rem 0;
+}
+
+.announcement-card {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.announcement-card p:nth-of-type(-n+2)::after {
+  content: "";
+  display: block;
+  width: 100%; 
+  height: 1px; 
+  background-color: black;
+  margin-top: 10px; 
+  margin-bottom: 10px; 
+}
+
+.trending {
+    grid-area: trending;
+    margin: 0 1rem 1rem;
+}
+
+.trending-card {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.trend {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 1rem;
+}
